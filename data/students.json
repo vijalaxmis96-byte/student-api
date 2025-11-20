@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1a2b3c4d-1111-2222-3333-000000000001",
+    "name": "John Doe",
+    "age": 20,
+    "course": "BCA",
+    "year": "2nd",
+    "status": "active"
+  },
+  {
+    "id": "1a2b3c4d-1111-2222-3333-000000000002",
+    "name": "Neha Sharma",
+    "age": 19,
+    "course": "BSc CS",
+    "year": "1st",
+    "status": "active"
+  },
+  {
+    "id": "1a2b3c4d-1111-2222-3333-000000000003",
+    "name": "Arjun Kumar",
+    "age": 21,
+    "course": "BCom",
+    "year": "3rd",
+    "status": "inactive"
+  }
+]
